@@ -3,12 +3,12 @@
   "fund_name": "HDFC Nifty Private Bank ETF",
   "amc": "HDFC",
   "category": "ETF (Sectoral)",
-  "expense_ratio": "0.16%",
+  "expense_ratio": "0.17%",
   "exit_load": "0%",
   "min_sip_amount": "--",
   "lock_in_period": null,
   "riskometer": "Very High Risk",
   "benchmark": "Nifty Private Bank TR INR",
   "source_url": "https://www.indmoney.com/mutual-funds/hdfc-nifty-private-bank-etf-1042349",
-  "scraped_at": "2026-11-09T04:32:09.199133+00:00"
+  "scraped_at": "2026-11-27T06:17:25.737059+00:00"
 }
